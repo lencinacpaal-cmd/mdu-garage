@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MDU GARAGE Quilmes Oeste | Iluminación Vehicular, Detailing y Polarizado</title>
+<meta name="description" content="MDU GARAGE en Quilmes Oeste. Iluminación vehicular, detailing, pulido de ópticas, polarizado y audio con instalación profesional. Consultas por WhatsApp.">
+
+<meta property="og:title" content="MDU GARAGE | Iluminación y Detailing en Quilmes Oeste">
+<meta property="og:description" content="Iluminación vehicular, detailing, polarizado y audio con instalación profesional.">
+<meta property="og:type" content="website">
+
+<style>
+:root{
+ --bg:#0e0e0e; --card:#161616; --primary:#1dd1a1; --text:#f1f1f1; --muted:#aaa;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text)}
+a{text-decoration:none}
+header{
+ padding:80px 20px;text-align:center;
+ background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.9)),
+ url('https://images.unsplash.com/photo-1542362567-b07e54358753') center/cover;
+}
+header h1{font-size:2.5rem;margin:20px 0}
+header p{max-width:800px;margin:auto;color:#ddd}
+.cta{display:inline-block;margin-top:30px;padding:15px 30px;background:var(--primary);color:#000;font-weight:bold;border-radius:8px}
+
+section{padding:70px 20px}
+.container{max-width:1200px;margin:auto}
+h2{text-align:center;font-size:2.2rem;margin-bottom:15px}
+.subtitle{text-align:center;color:var(--muted);margin-bottom:40px}
+
+.services, .products{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;
+}
+.card{
+ background:var(--card);padding:20px;border-radius:10px;display:flex;flex-direction:column;
+}
+.card img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+.card h3{margin:10px 0}
+.card p{color:var(--muted);font-size:.9rem}
+.card a{
+ margin-top:auto;padding:12px;background:var(--primary);color:#000;text-align:center;
+ border-radius:6px;font-weight:bold;
+}
+
+.filters{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:15px;margin-bottom:30px;
+}
+.filters input,.filters select{
+ padding:12px;background:#111;border:1px solid #333;color:#fff;border-radius:6px;
+}
+
+.contact{background:#111;text-align:center;padding:60px 20px}
+footer{text-align:center;padding:20px;font-size:.8rem;color:#777}
+</style>
+</head>
+
+<body>
+
+<header>
+ <h1>Iluminamos tu camino. Detallamos tu estilo.</h1>
+ <p>
+  Iluminación vehicular · Detailing · Accesorios · Instalación profesional<br>
+  Audio · Pulido de ópticas · Colocación de faros · Polarizado
+ </p>
+ <a class="cta" href="https://wa.me/5491133636944" target="_blank">Consultar por WhatsApp</a>
+</header>
+
+<section>
+ <div class="container">
+  <h2>Servicios</h2>
+  <p class="subtitle">Trabajo profesional y resultados reales</p>
+  <div class="services">
+   <div class="card"><h3>💡 Iluminación vehicular</h3><p>LED, DRL, faros y barras.</p></div>
+   <div class="card"><h3>🔊 Audio vehicular</h3><p>Parlantes y estéreos.</p></div>
+   <div class="card"><h3>✨ Detailing</h3><p>Limpieza, estética y ópticas.</p></div>
+   <div class="card"><h3>🕶️ Polarizado</h3><p>Instalación profesional.</p></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="container">
+  <h2>Catálogo</h2>
+  <p class="subtitle">Consultá disponibilidad y turnos</p>
+
+  <div class="filters">
+   <input id="search" placeholder="Buscar producto...">
+   <select id="category">
+    <option value="">Todas las categorías</option>
+    <option value="iluminacion">Iluminación</option>
+    <option value="audio">Audio</option>
+    <option value="detailing">Detailing</option>
+    <option value="polarizado">Polarizado</option>
+   </select>
+  </div>
+
+  <div class="products">
+   <div class="card" data-name="LED H7" data-category="iluminacion">
+    <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738">
+    <h3>LED H7 Alta/Baja</h3>
+    <p>Más visibilidad y estética.</p>
+    <a href="https://wa.me/5491133636944?text=Hola!%20Quiero%20consultar%20por%20LED%20H7." target="_blank">Consultar</a>
+   </div>
+
+   <div class="card" data-name="Parlantes 6x9" data-category="audio">
+    <img src="https://images.unsplash.com/photo-1593697820984-4f4a53c6e4b5">
+    <h3>Parlantes 6x9</h3>
+    <p>Mejor sonido.</p>
+    <a href="https://wa.me/5491133636944?text=Hola!%20Quiero%20consultar%20por%20parlantes%206x9." target="_blank">Consultar</a>
+   </div>
+
+   <div class="card" data-name="Pulido de ópticas" data-category="detailing">
+    <img src="https://images.unsplash.com/photo-1625047509168-a7026f36de04">
+    <h3>Pulido de ópticas</h3>
+    <p>Recuperá visibilidad.</p>
+    <a href="https://wa.me/5491133636944?text=Hola!%20Quiero%20consultar%20por%20pulido%20de%20%C3%B3pticas." target="_blank">Consultar</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="contact">
+ <h2>Contacto</h2>
+ <p>📍 P. Elustondo 4470 – Quilmes Oeste</p>
+ <p>🕒 Lun a Vie 08:30–13 / 14:30–18 · Sáb 09–13</p>
+ <a class="cta" href="https://wa.me/5491133636944" target="_blank">Reservar turno</a>
+</section>
+
+<footer>
+ © MDU GARAGE · Quilmes Oeste
+</footer>
+
+<script>
+const search=document.getElementById("search");
+const category=document.getElementById("category");
+const cards=document.querySelectorAll(".card");
+function filter(){
+ const s=search.value.toLowerCase();
+ const c=category.value;
+ cards.forEach(card=>{
+  const ok=card.dataset.name.toLowerCase().includes(s)&&(!c||card.dataset.category===c);
+  card.style.display=ok?"flex":"none";
+ });
+}
+search.addEventListener("input",filter);
+category.addEventListener("change",filter);
+</script>
+
+</body>
+</html>
